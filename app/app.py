@@ -2,6 +2,8 @@
 """Main app module
 """
 
+import lib.transport
+import lib.session
 import time
 import sys
 
