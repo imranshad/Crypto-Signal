@@ -2,6 +2,7 @@
 """Main app module
 """
 
+import lib.session
 import time
 import sys
 
